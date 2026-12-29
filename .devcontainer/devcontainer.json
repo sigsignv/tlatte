@@ -20,8 +20,17 @@
 		"vscode": {
 			"extensions": [
 				"EditorConfig.EditorConfig",
-				"ms-azuretools.vscode-containers"
-			]
+				"ms-azuretools.vscode-containers",
+				"ms-vscode.cpptools"
+			],
+			"settings": {
+				"C_Cpp.default.cStandard": "c99",
+				"files.associations": {
+					"*.h": "c",
+					"Makefile.am": "makefile",
+					"Makefile.in": "makefile"
+				}
+			}
 		}
 	}
 
