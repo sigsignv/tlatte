@@ -22,7 +22,12 @@
 				"EditorConfig.EditorConfig",
 				"ms-azuretools.vscode-containers",
 				"ms-vscode.cpptools"
-			]
+			],
+			"settings": {
+				"files.associations": {
+					"Makefile.am": "makefile"
+				}
+			}
 		}
 	}
 
