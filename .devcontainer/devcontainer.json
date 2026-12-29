@@ -30,6 +30,10 @@
 					".clang-format": "yaml",
 					"Makefile.am": "makefile",
 					"Makefile.in": "makefile"
+				},
+				"[c]": {
+					"editor.defaultFormatter": "ms-vscode.cpptools",
+					"editor.formatOnSave": true
 				}
 			}
 		}
