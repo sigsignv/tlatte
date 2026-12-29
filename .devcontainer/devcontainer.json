@@ -24,6 +24,7 @@
 				"ms-vscode.cpptools"
 			],
 			"settings": {
+				"C_Cpp.default.cStandard": "c99",
 				"files.associations": {
 					"Makefile.am": "makefile"
 				}
