@@ -25,6 +25,7 @@
 			],
 			"settings": {
 				"C_Cpp.default.cStandard": "c99",
+				"C_Cpp.clang_format_path": "/usr/bin/clang-format-22",
 				"files.associations": {
 					"*.h": "c",
 					".clang-format": "yaml",

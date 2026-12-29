@@ -8,4 +8,4 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     apt-get install -y --no-install-recommends \
         autoconf \
         automake \
-        clang-format
+        clang-format-22
