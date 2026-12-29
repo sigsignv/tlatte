@@ -26,6 +26,7 @@
 			"settings": {
 				"C_Cpp.default.cStandard": "c99",
 				"files.associations": {
+					"*.h": "c",
 					"Makefile.am": "makefile"
 				}
 			}
