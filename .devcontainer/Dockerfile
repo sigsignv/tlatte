@@ -10,4 +10,5 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
         automake \
         bear \
         clang-format-22 \
+        clang-tidy-22 \
         clangd-22

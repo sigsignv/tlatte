@@ -29,6 +29,7 @@
 					"*.h": "c",
 					".clangd": "yaml",
 					".clang-format": "yaml",
+					".clang-tidy": "yaml",
 					"Makefile.am": "makefile",
 					"Makefile.in": "makefile"
 				},
