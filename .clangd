@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - -std=c99
+    - -Wall
+    - -Wextra
+    - -Wpedantic
+    - -Wvla
+    - -Wconversion
+    - -Wstrict-prototypes
+    - -Wmissing-prototypes
+    - -Wmissing-variable-declarations

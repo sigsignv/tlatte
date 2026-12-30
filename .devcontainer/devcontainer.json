@@ -20,20 +20,20 @@
 		"vscode": {
 			"extensions": [
 				"EditorConfig.EditorConfig",
-				"ms-azuretools.vscode-containers",
-				"ms-vscode.cpptools"
+				"llvm-vs-code-extensions.vscode-clangd",
+				"ms-azuretools.vscode-containers"
 			],
 			"settings": {
-				"C_Cpp.default.cStandard": "c99",
-				"C_Cpp.clang_format_path": "/usr/bin/clang-format-22",
+				"clangd.path": "/usr/bin/clangd-22",
 				"files.associations": {
 					"*.h": "c",
+					".clangd": "yaml",
 					".clang-format": "yaml",
 					"Makefile.am": "makefile",
 					"Makefile.in": "makefile"
 				},
 				"[c]": {
-					"editor.defaultFormatter": "ms-vscode.cpptools",
+					"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd",
 					"editor.formatOnSave": true
 				}
 			}
