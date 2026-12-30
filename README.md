@@ -25,6 +25,14 @@ Run the executable:
 $ ./src/tlatte
 ```
 
+To generate `compile_commands.json` for clangd, run a clean build with Bear
+from the `build` directory:
+
+```console
+$ make clean
+$ bear -- make
+```
+
 ## Author
 
 - Sigsign <<sig@signote.cc>>
