@@ -15,8 +15,8 @@
 
 # Build artifacts
 /build/
-/src/tlatte
-/tlatte-*.tar.*
+/src/yama
+/yama-*.tar.*
 *.o
 *.exe
 
