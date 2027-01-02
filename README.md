@@ -1,4 +1,4 @@
-# tlatte
+# Yama
 
 ## Development
 
@@ -22,7 +22,7 @@ $ make
 Run the executable:
 
 ```console
-$ ./src/tlatte
+$ ./src/yama
 ```
 
 To generate `compile_commands.json` for clangd, run a clean build with Bear

@@ -1,4 +1,4 @@
-bin_PROGRAMS = src/tlatte
-src_tlatte_SOURCES = src/main.c
+bin_PROGRAMS = src/yama
+src_yama_SOURCES = src/main.c
 
 EXTRA_DIST = LICENSE README.md
